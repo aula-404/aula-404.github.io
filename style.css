@@ -1,0 +1,29 @@
+@font-face { font-family: "Bricolage Grotesque"; font-weight: 800; font-display: swap; src: url("fonts/bricolage-grotesque-latin-800-normal.woff2") format("woff2"); }
+@font-face { font-family: "Source Sans 3"; font-weight: 400; font-display: swap; src: url("fonts/source-sans-3-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Source Sans 3"; font-weight: 600; font-display: swap; src: url("fonts/source-sans-3-latin-600-normal.woff2") format("woff2"); }
+
+:root { --paper: #f1ebdd; --ink: #202522; --muted: #5c615d; --card: #e5dccb; --accent: #c36a49; --gold: #d5aa52; --sage: #87977b; }
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); }
+body { margin: 0; font: 400 1.125rem/1.65 "Source Sans 3", system-ui, sans-serif; }
+.wrap { max-width: 44rem; margin: 0 auto; padding: 3rem 1.5rem 4rem; }
+header.site { background: var(--ink); color: var(--paper); }
+header.site .wrap { padding-top: 1.25rem; padding-bottom: 1.25rem; display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+.logo { font: 800 1.6rem/1 "Bricolage Grotesque", system-ui, sans-serif; color: var(--paper); text-decoration: none; letter-spacing: -0.02em; }
+.logo span { color: var(--accent); }
+nav a { color: var(--paper); margin-left: 1.25rem; text-decoration: none; font-weight: 600; font-size: 1rem; }
+nav a:first-child { margin-left: 0; }
+nav a:hover, nav a[aria-current="page"] { color: var(--gold); }
+h1, h2 { font-family: "Bricolage Grotesque", system-ui, sans-serif; font-weight: 800; line-height: 1.1; letter-spacing: -0.02em; }
+h1 { font-size: clamp(2.2rem, 6vw, 3.4rem); margin: 0 0 1rem; }
+h1 em { font-style: normal; color: var(--accent); text-decoration: underline var(--gold) 0.12em; text-underline-offset: 0.12em; }
+h2 { font-size: 1.5rem; margin: 2.5rem 0 0.5rem; }
+.kicker { font-weight: 600; text-transform: uppercase; letter-spacing: 0.12em; font-size: 0.85rem; color: var(--sage); margin: 0 0 0.75rem; }
+.lead { font-size: 1.3rem; color: var(--muted); }
+.card { background: var(--card); border-radius: 14px; padding: 1.25rem 1.5rem; margin: 1.5rem 0; }
+.card ul { margin: 0.25rem 0 0; padding-left: 1.2rem; }
+a { color: var(--accent); }
+.updated { color: var(--muted); font-size: 0.95rem; }
+footer { border-top: 1px solid rgba(32, 37, 34, 0.14); }
+footer .wrap { padding-top: 1.5rem; padding-bottom: 2rem; font-size: 0.95rem; color: var(--muted); }
+footer a { margin-right: 1rem; }
